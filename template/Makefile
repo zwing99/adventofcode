@@ -27,7 +27,7 @@ test2:
 part2: solve2.py
 solve2.py:
 	cp solve.py solve2.py
-	code -r solve2.py
+	zed -e solve2.py
 input.txt:
 	$(eval URL:=https://adventofcode.com/${YEAR}/day/${DAY}/input)
 	@echo curling ${URL}
